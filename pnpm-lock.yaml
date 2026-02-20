@@ -16,7 +16,7 @@ importers:
         version: 14.0.0(@metamask/eslint-config@14.1.0(eslint-config-prettier@9.1.2(eslint@9.39.2))(eslint-plugin-import-x@4.16.1(@typescript-eslint/utils@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint-import-resolver-node@0.3.9)(eslint@9.39.2))(eslint-plugin-jsdoc@50.8.0(eslint@9.39.2))(eslint-plugin-prettier@5.5.5(@types/eslint@9.6.1)(eslint-config-prettier@9.1.2(eslint@9.39.2))(eslint@9.39.2)(prettier@3.8.1))(eslint-plugin-promise@7.2.1(eslint@9.39.2))(eslint@9.39.2)(prettier@3.8.1))(eslint@9.39.2)
       '@metamask/eslint-config-jest':
         specifier: ^14.0.0
-        version: 14.1.0(@metamask/eslint-config@14.1.0(eslint-config-prettier@9.1.2(eslint@9.39.2))(eslint-plugin-import-x@4.16.1(@typescript-eslint/utils@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint-import-resolver-node@0.3.9)(eslint@9.39.2))(eslint-plugin-jsdoc@50.8.0(eslint@9.39.2))(eslint-plugin-prettier@5.5.5(@types/eslint@9.6.1)(eslint-config-prettier@9.1.2(eslint@9.39.2))(eslint@9.39.2)(prettier@3.8.1))(eslint-plugin-promise@7.2.1(eslint@9.39.2))(eslint@9.39.2)(prettier@3.8.1))(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(eslint@9.39.2)
+        version: 14.1.0(@metamask/eslint-config@14.1.0(eslint-config-prettier@9.1.2(eslint@9.39.2))(eslint-plugin-import-x@4.16.1(@typescript-eslint/utils@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint-import-resolver-node@0.3.9)(eslint@9.39.2))(eslint-plugin-jsdoc@50.8.0(eslint@9.39.2))(eslint-plugin-prettier@5.5.5(@types/eslint@9.6.1)(eslint-config-prettier@9.1.2(eslint@9.39.2))(eslint@9.39.2)(prettier@3.8.1))(eslint-plugin-promise@7.2.1(eslint@9.39.2))(eslint@9.39.2)(prettier@3.8.1))(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(eslint@9.39.2)
       '@metamask/eslint-config-nodejs':
         specifier: ^14.0.0
         version: 14.0.0(@metamask/eslint-config@14.1.0(eslint-config-prettier@9.1.2(eslint@9.39.2))(eslint-plugin-import-x@4.16.1(@typescript-eslint/utils@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint-import-resolver-node@0.3.9)(eslint@9.39.2))(eslint-plugin-jsdoc@50.8.0(eslint@9.39.2))(eslint-plugin-prettier@5.5.5(@types/eslint@9.6.1)(eslint-config-prettier@9.1.2(eslint@9.39.2))(eslint@9.39.2)(prettier@3.8.1))(eslint-plugin-promise@7.2.1(eslint@9.39.2))(eslint@9.39.2)(prettier@3.8.1))(eslint-plugin-n@17.23.2(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)
@@ -37,7 +37,7 @@ importers:
         version: 4.16.1(@typescript-eslint/utils@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint-import-resolver-node@0.3.9)(eslint@9.39.2)
       eslint-plugin-jest:
         specifier: ^28.8.3
-        version: 28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3)
+        version: 28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3)
       eslint-plugin-jsdoc:
         specifier: ^50.2.4
         version: 50.8.0(eslint@9.39.2)
@@ -116,16 +116,16 @@ importers:
         version: 9.39.2
       gatsby:
         specifier: ^5.14.5
-        version: 5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3)
+        version: 5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3)
       gatsby-plugin-manifest:
         specifier: ^5.14.0
-        version: 5.16.0(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3))(graphql@16.12.0)
+        version: 5.16.0(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3))(graphql@16.12.0)
       gatsby-plugin-styled-components:
         specifier: ^6.14.0
-        version: 6.16.0(babel-plugin-styled-components@2.1.4(@babel/core@7.29.0)(styled-components@5.3.3(@babel/core@7.29.0)(react-dom@18.3.1(react@18.3.1))(react-is@18.3.1)(react@18.3.1)))(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@5.3.3(@babel/core@7.29.0)(react-dom@18.3.1(react@18.3.1))(react-is@18.3.1)(react@18.3.1))
+        version: 6.16.0(babel-plugin-styled-components@2.1.4(@babel/core@7.29.0)(styled-components@5.3.3(@babel/core@7.29.0)(react-dom@18.3.1(react@18.3.1))(react-is@18.3.1)(react@18.3.1)))(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@5.3.3(@babel/core@7.29.0)(react-dom@18.3.1(react@18.3.1))(react-is@18.3.1)(react@18.3.1))
       gatsby-plugin-svgr:
         specifier: ^3.0.0-beta.0
-        version: 3.0.0-beta.0(@svgr/webpack@6.5.1)(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3))
+        version: 3.0.0-beta.0(@svgr/webpack@6.5.1)(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3))
       rimraf:
         specifier: ^3.0.2
         version: 3.0.2
@@ -150,7 +150,7 @@ importers:
         version: 8.4.0(@babel/runtime@7.28.6)(typescript@5.7.3)(webextension-polyfill@0.12.0)
       '@metamask/snaps-jest':
         specifier: ^9.8.0
-        version: 9.8.0(@babel/runtime@7.28.6)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/address-book-controller@7.0.1(@babel/runtime@7.28.6))(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-controllers@17.2.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(react@18.3.1)(webextension-polyfill@0.12.0)
+        version: 9.8.0(@babel/runtime@7.28.6)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(react@18.3.1)(webextension-polyfill@0.12.0)
       '@types/jest':
         specifier: ^27.5.2
         version: 27.5.2
@@ -1412,6 +1412,13 @@ packages:
       '@metamask/providers': ^22.0.0
       webextension-polyfill: ^0.10.0 || ^0.11.0 || ^0.12.0
 
+  '@metamask/accounts-controller@36.0.1':
+    resolution: {integrity: sha512-kYN5yEjRh4VpbXgs6CSJ92wLO+BC+EVoMDD8gIZkUVIlTr4XvH90ReeXFpEXLDfJdCkvkmJNJ5B/3wNtvq8H9Q==}
+    engines: {node: ^18.18 || >=20}
+    peerDependencies:
+      '@metamask/providers': ^22.0.0
+      webextension-polyfill: ^0.10.0 || ^0.11.0 || ^0.12.0
+
   '@metamask/address-book-controller@7.0.1':
     resolution: {integrity: sha512-6yIE2NvsjnVWDR408M/YFDOZZNjR0Uykc8dFeEwGfbPSRkpc7X6Aa218kvUDOb97W6U+tFevZqAWd0Dr4LKSRw==}
     engines: {node: ^18.18 || >=20}
@@ -1438,8 +1445,14 @@ packages:
     peerDependencies:
       '@babel/runtime': ^7.0.0
 
-  '@metamask/core-backend@5.1.0':
-    resolution: {integrity: sha512-V/inWXdfLtQIndwFgDoZOEY9KVtyRLnNWKbeMYV7+jzvAMGXjDh6HYW8LYkxDza6KsaZwLoVynpaAxzKBzENDw==}
+  '@metamask/controller-utils@11.19.0':
+    resolution: {integrity: sha512-obPzdJhxCHcHf3oOq5vDh6w9GochsjIa0FLoTNY3BhGNxJOSmwL8OkQGCp+Hf1nZIX/VBeiiPk3JL1PUDzqCsg==}
+    engines: {node: ^18.18 || >=20}
+    peerDependencies:
+      '@babel/runtime': ^7.0.0
+
+  '@metamask/core-backend@5.1.1':
+    resolution: {integrity: sha512-pJtpboDxiSYJl1hkp2EuQ9Srg/3hGfa+++Vqr8TZKxLTkIJuEYUDayYN4k3STnnCnnvS4BNAfytQupp3klHhdw==}
     engines: {node: ^18.18 || >=20}
 
   '@metamask/eslint-config-browser@14.0.0':
@@ -1531,6 +1544,12 @@ packages:
     peerDependencies:
       '@metamask/keyring-api': ^21.2.0
 
+  '@metamask/eth-snap-keyring@19.0.0':
+    resolution: {integrity: sha512-XjpoS6UgSi82tLOuoB4mkbQyVzU3RtlVtkYT1kNXNp+6dcgufHA2v7Fict8et5r1ATqsvgi0KPj+D+jZVarFvw==}
+    engines: {node: ^18.18 || >=20}
+    peerDependencies:
+      '@metamask/keyring-api': ^21.4.0
+
   '@metamask/ethjs-contract@0.4.1':
     resolution: {integrity: sha512-QU/SQ6ZUZYzxNo81VzHtyJoFb11gZCHk6tnMSNv1OgPCJui2DKsfgk+VIJHaarL9gUohYNDYkjnAvwafyKiJSA==}
     engines: {node: '>=8.17.0', npm: '>=6'}
@@ -1573,14 +1592,18 @@ packages:
     peerDependencies:
       '@babel/runtime': ^7.0.0
 
-  '@metamask/gas-fee-controller@26.0.2':
-    resolution: {integrity: sha512-gnQKGJoIRiurOSNRE0Rrta1MJXFYL52DjbS8uAx7CjpyrIulS4iqZREhAM4h/U6jqw+kjxXhjYrCkacMJ2PQKg==}
+  '@metamask/gas-fee-controller@26.0.3':
+    resolution: {integrity: sha512-8LIu1wrp2ZID0Gzel++ByGaXicjJiYhhq0hWLDaSURXEx7q/03Q08upgrTceRj0Ctp836cFcUD5Zgvx1yMqthg==}
     engines: {node: ^18.18 || >=20}
     peerDependencies:
       '@babel/runtime': ^7.0.0
 
   '@metamask/json-rpc-engine@10.2.1':
     resolution: {integrity: sha512-LHWNvEGHh4Ht2c52J4ol89IyQfZUsLUGrFI/OZh1X4l+Dn3lxyJc6xIIpCZFYYG9rybQB/Sp7xR8RTZTb66iTw==}
+    engines: {node: ^18.18 || >=20}
+
+  '@metamask/json-rpc-engine@10.2.2':
+    resolution: {integrity: sha512-F8t3QDACD7Ll6ZdPIsIm/e62A7AXRGTpV1GPqnOZZVWyeUalDkX2Pnv9MaWKKwoquGh8xv/K4g/c3ryuYVBfMA==}
     engines: {node: ^18.18 || >=20}
 
   '@metamask/json-rpc-middleware-stream@8.0.8':
@@ -1591,12 +1614,16 @@ packages:
     resolution: {integrity: sha512-k9/MljlUqXC86hAOp6QGUwNm9ODWuA/YkMxiEwXcChNJgQSYfPzDh+Hp6Agf3g2mLKagMbl2nkH0+4vas+Pnyw==}
     engines: {node: ^18.20 || ^20.17 || >=22}
 
-  '@metamask/keyring-api@21.3.0':
-    resolution: {integrity: sha512-qQxpMREQqIvOrAfUXaVp1+2XgLRI2YKYuvYpkMZb4dPpbJpEzaJIO9RfobBls+wgmHBLoI25i1HqyMTs27SXkg==}
+  '@metamask/keyring-api@21.5.0':
+    resolution: {integrity: sha512-5LlFSgiZqx4MMQZ/OaiMHT2+XnYQFaJSof131C63oa+QcMBw5g+z3EeFsPBLcfKt6FKhun24/NQ5jZPvClu4WQ==}
     engines: {node: ^18.18 || >=20}
 
   '@metamask/keyring-controller@25.1.0':
     resolution: {integrity: sha512-a08nIDcOlwZZn1EcKJuqJkoCfFIyVEnqOzQTLuN7DnWZHZX5Zb7m2CkpL+64e+isBjipji/HAPeE4EnLWFtNXw==}
+    engines: {node: ^18.18 || >=20}
+
+  '@metamask/keyring-internal-api@10.0.0':
+    resolution: {integrity: sha512-UMkZ1y/HaEGdPwhZZPu6WmSB+xEyJmUl+Cwyd5DAmRjIRks7I34nKQfUFJsbEN48hVfwjo68laaCwJG9hWWJWw==}
     engines: {node: ^18.18 || >=20}
 
   '@metamask/keyring-internal-api@9.1.1':
@@ -1607,21 +1634,25 @@ packages:
     resolution: {integrity: sha512-afZInYRM4P8KBfJxYA9qD4Kz+ME/p8SMaxban8XiSh82WanS1uJL8VmMuwn823UVE52jEHtAVup4FemObNibmw==}
     engines: {node: ^18.18 || >=20}
 
-  '@metamask/keyring-snap-client@8.1.1':
-    resolution: {integrity: sha512-/hGn5rg1fGdXY3KJ/otp7b/qhQXdK28Tha7O7ggz/pLu3v+63OpiDqt7eEHIcNuY8tebk/fLTh5Jxka1bY81fQ==}
+  '@metamask/keyring-internal-snap-client@9.0.0':
+    resolution: {integrity: sha512-ayTVNGuen3Ilv76l5HgQ5bu64oHCB2vQt1ehosfMhECkLf2aC2HGba0y6vAc0Rijt8jrWMQ4C7jZEkNH4NeyhA==}
+    engines: {node: ^18.18 || >=20}
+
+  '@metamask/keyring-snap-client@8.2.0':
+    resolution: {integrity: sha512-zesOZDS1WeZSb7FI4eVzdZpEBA/nu9GiZShcto/ifjS3IwziZ+ouWzVJFCYirWZbcCK26zOHeZE31RFkBVzpMA==}
     engines: {node: ^18.18 || >=20}
     peerDependencies:
       '@metamask/providers': ^19.0.0
 
-  '@metamask/keyring-snap-sdk@7.1.1':
-    resolution: {integrity: sha512-AOdmtyf2t7yIzPj0XKau5c66xtbZmWX8ndU3QaI/WjGf4coESlz0DeqJpuZU+T7hjheAYhjZOmSGaHd50htkKA==}
+  '@metamask/keyring-snap-sdk@7.2.0':
+    resolution: {integrity: sha512-qk0/GsFH665lRVO769bWcfCGGEvEy7J1XrRbOyrG+9CI3y3W4c1nMSTntnkZrz2eQ+b5rfY298Xko+qSihbBnA==}
     engines: {node: ^18.18 || >=20}
     peerDependencies:
-      '@metamask/keyring-api': ^21.2.0
+      '@metamask/keyring-api': ^21.4.0
       '@metamask/providers': ^19.0.0
 
-  '@metamask/keyring-utils@3.1.0':
-    resolution: {integrity: sha512-ZsmtlCKZQo27xDXbPFM06u0NgTRwIVFJsHju2vPX4XGtEGh1Rd/gNGu8TePJGuTWbgvUVEvnk29c0njudbMprA==}
+  '@metamask/keyring-utils@3.2.0':
+    resolution: {integrity: sha512-R+X/kYqd1r6kMHPAWpEc0LgVlgShci2iJAd8eNq+xpB/lB/H6w3KkEzBHXM5BsJWOTy27rAK71sbOZvue7Bgdg==}
     engines: {node: ^18.18 || >=20}
 
   '@metamask/message-manager@14.1.0':
@@ -1638,6 +1669,10 @@ packages:
 
   '@metamask/network-controller@29.0.0':
     resolution: {integrity: sha512-53NzeHfYBk1H3neUXUcG5ByYuvdSozyWdD0V2c2Ed/BmcKyptqIhfP2wyczONwu8g2oow8Y3NkLy37RgHyi8bg==}
+    engines: {node: ^18.18 || >=20}
+
+  '@metamask/network-controller@30.0.0':
+    resolution: {integrity: sha512-bsKRHByg6Lqay/Dk09M2oJuWsduDl+eotz612nCDGUIibC6/mh/NA9P5/mVYapgjEFktxo1MIfmu0Ke07SjIng==}
     engines: {node: ^18.18 || >=20}
 
   '@metamask/nonce-tracker@6.1.0':
@@ -1662,22 +1697,19 @@ packages:
     peerDependencies:
       '@metamask/transaction-controller': ^62.0.0
 
-  '@metamask/polling-controller@16.0.2':
-    resolution: {integrity: sha512-wgK9L2V8vI7iqk2ZbZ1NPgs7a+wa7aKNRha+g65OHOB5KQpq4CNRsLzayvwSHy55K8xEm5+6NIGoIPKDruwbMA==}
+  '@metamask/polling-controller@16.0.3':
+    resolution: {integrity: sha512-z0mZyC9qxaI6hVEZ4zwUuosgMIK1OkiqDaem48SI1AXyPYecqa2/hOxljxcL0zo31knQ2LAxW7dhO4LVtyZGLQ==}
     engines: {node: ^18.18 || >=20}
 
   '@metamask/post-message-stream@10.0.0':
     resolution: {integrity: sha512-nFepq24aGQw81hkSgCIEBYFpNocnLZpIArCEICdT74pLTMXLgm4G8aHSszF+sOOvnMKW8zV56og9ImZSondIjA==}
     engines: {node: ^18.18 || ^20.14 || >=22}
 
-  '@metamask/profile-sync-controller@27.0.0':
-    resolution: {integrity: sha512-Bw3KC73QBZB36RvZsAuAdvnhCAcpWfl9jQtIoBX0QOdyHykgjwTrOQ9EPTw3H/C0k0sJipG13auLCzI06RFz1w==}
+  '@metamask/profile-sync-controller@27.1.0':
+    resolution: {integrity: sha512-PkwsZEN3UixpYRRMPyf+Ts8KI/rUJgN37np6vocqwXmltjJ+OGdnkFlfrsHyrcsXBr9VBmCWfVoajIFzV73UCA==}
     engines: {node: ^18.18 || >=20}
     peerDependencies:
-      '@metamask/address-book-controller': ^7.0.1
-      '@metamask/keyring-controller': ^25.0.0
       '@metamask/providers': ^22.0.0
-      '@metamask/snaps-controllers': ^14.0.0
       webextension-polyfill: ^0.10.0 || ^0.11.0 || ^0.12.0
 
   '@metamask/providers@22.1.1':
@@ -1748,10 +1780,6 @@ packages:
     resolution: {integrity: sha512-V+wyZEvURUBBN6gzgCozIQ1MXDU6ihXSjeQxXpdFDNR+SXYs1dyLoivX91qhCh8cbHmTmE2l+n/V2cgrGsMGNA==}
     engines: {node: ^20 || >=22}
 
-  '@metamask/snaps-sdk@9.3.0':
-    resolution: {integrity: sha512-o/XxzQNl59HjsesNAAK1UqVNQmujloAxCNfIii/z4wLFNe7+sg7Swsw4My5jR6xRLgzSaSBwW3dczYdVTpA06g==}
-    engines: {node: ^20 || >=22}
-
   '@metamask/snaps-simulation@3.8.0':
     resolution: {integrity: sha512-uZVYMu4mdNQyyZnzlT4RRmVu5rC4rTOMjimRono/E6sISJK0zeB9LiO/+/fdaxd3qpoNuVv5zyQPtWzEH4Pd9w==}
     engines: {node: ^20 || >=22}
@@ -1782,6 +1810,10 @@ packages:
     peerDependencies:
       '@babel/runtime': ^7.0.0
       '@metamask/eth-block-tracker': '>=9'
+
+  '@metamask/utils@11.10.0':
+    resolution: {integrity: sha512-+bWmTOANx1MbBW6RFM8Se4ZoigFYGXiuIrkhjj4XnG5Aez8uWaTSZ76yn9srKKClv+PoEVoAuVtcUOogFEMUNA==}
+    engines: {node: ^18.18 || ^20.14 || >=22}
 
   '@metamask/utils@11.9.0':
     resolution: {integrity: sha512-wRnoSDD9jTWOge/+reFviJQANhS+uy8Y+OEwRanp5mQeGTjBFmK1r2cTOnei2UCZRV1crXHzeJVSFEoDDcgRbA==}
@@ -2523,6 +2555,9 @@ packages:
 
   '@types/node@25.2.0':
     resolution: {integrity: sha512-DZ8VwRFUNzuqJ5khrvwMXHmvPe+zGayJhr2CDNiKB1WBE1ST8Djl00D0IC4vvNmHMdj6DlbYRIaFE7WHjlDl5w==}
+
+  '@types/node@25.3.0':
+    resolution: {integrity: sha512-4K3bqJpXpqfg2XKGK9bpDTc6xO/xoUP/RBWS7AtRMug6zZFaRekiLzjVtAoZMquxoAbzBvy5nxQ7veS5eYzf8A==}
 
   '@types/parse-json@4.0.2':
     resolution: {integrity: sha512-dISoDXWWQwUquiKsyZ4Ng+HX2KsPL7LyHKHQwgGFEA3IaKac4Obd+h2a/a6waisAoepJlBcx9paWqjA8/HVjCw==}
@@ -3325,6 +3360,9 @@ packages:
 
   bn.js@5.2.2:
     resolution: {integrity: sha512-v2YAxEmKaBLahNwE1mjp4WON6huMNeuDvagFZW+ASCuA/ku0bXR9hSMw0XpiqMoA3+rmnyck/tPRSFQkoC9Cuw==}
+
+  bn.js@5.2.3:
+    resolution: {integrity: sha512-EAcmnPkxpntVL+DS7bO1zhcZNvCkxqtkd0ZY53h06GNQ3DEkkGZ/gKgmDv6DdZQGj9BgfSPKtJJ7Dp1GPP8f7w==}
 
   body-parser@1.20.4:
     resolution: {integrity: sha512-ZTgYYLMOXY9qKU/57FAo8F+HA2dGX7bqGc71txDRC1rS4frdFI5R7NhluHxH6M0YItAP0sHB4uqAOcYKxO6uGA==}
@@ -6788,6 +6826,7 @@ packages:
   prebuild-install@7.1.3:
     resolution: {integrity: sha512-8Mf2cbV7x1cXPUILADGI3wuhfqWvtiLA1iclTDbFRZkgRQS0NqsPZphna9V+HyTEadheuPmjaJMsbzKQFOzLug==}
     engines: {node: '>=10'}
+    deprecated: No longer maintained. Please contact the author of the relevant native addon; alternatives are available.
     hasBin: true
 
   prelude-ls@1.2.1:
@@ -7230,6 +7269,11 @@ packages:
 
   semver@7.7.3:
     resolution: {integrity: sha512-SdsKMrI9TdgjdweUSR9MweHA4EJ8YxHn8DFaDisvhVlUOe4BF1tLD7GAj0lIqWVl+dPb/rExr0Btby5loQm20Q==}
+    engines: {node: '>=10'}
+    hasBin: true
+
+  semver@7.7.4:
+    resolution: {integrity: sha512-vFKC2IEtQnVhpT78h1Yp8wzwrf8CM+MzKMHGJZfBtzhZNycRFnXsHk6E5TxIkkMsgNS7mdX3AGB7x2QM2di4lA==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -7939,6 +7983,9 @@ packages:
 
   undici-types@7.16.0:
     resolution: {integrity: sha512-Zz+aZWSj8LE6zoxD+xrjh4VfkIG8Ya6LvYkZqtUQGJPZjYl53ypCaUwWqo7eI0x66KBGeRo+mlBEkMSeSZ38Nw==}
+
+  undici-types@7.18.2:
+    resolution: {integrity: sha512-AsuCzffGHJybSaRrmr5eHr81mwJU3kjw6M+uprWvCXiNeN9SOGwQ3Jn8jb8m3Z6izVgknn1R0FTCEAP2QrLY/w==}
 
   unicode-canonical-property-names-ecmascript@2.0.1:
     resolution: {integrity: sha512-dA8WbNeb2a6oQzAQ55YlT5vQAWGV9WXOsi3SskE3bcCdM0P4SDd+24zS/OCacdRq5BkdsRj9q3Pg6YyQoxIGqg==}
@@ -9423,7 +9470,7 @@ snapshots:
     dependencies:
       '@ethersproject/bytes': 5.8.0
       '@ethersproject/logger': 5.8.0
-      bn.js: 5.2.2
+      bn.js: 5.2.3
 
   '@ethersproject/bytes@5.8.0':
     dependencies:
@@ -9556,7 +9603,7 @@ snapshots:
       '@ethersproject/bytes': 5.8.0
       '@ethersproject/logger': 5.8.0
       '@ethersproject/properties': 5.8.0
-      bn.js: 5.2.2
+      bn.js: 5.2.3
       elliptic: 6.6.1
       hash.js: 1.1.7
 
@@ -10076,26 +10123,56 @@ snapshots:
   '@metamask/abi-utils@3.0.0':
     dependencies:
       '@metamask/superstruct': 3.2.1
-      '@metamask/utils': 11.9.0
+      '@metamask/utils': 11.10.0
     transitivePeerDependencies:
       - supports-color
 
-  '@metamask/accounts-controller@35.0.2(@babel/runtime@7.28.6)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/address-book-controller@7.0.1(@babel/runtime@7.28.6))(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-controllers@17.2.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(webextension-polyfill@0.12.0)':
+  '@metamask/accounts-controller@35.0.2(@babel/runtime@7.28.6)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(webextension-polyfill@0.12.0)':
     dependencies:
       '@ethereumjs/util': 9.1.0
       '@metamask/base-controller': 9.0.0
-      '@metamask/eth-snap-keyring': 18.0.2(@metamask/keyring-api@21.3.0)
-      '@metamask/keyring-api': 21.3.0
+      '@metamask/eth-snap-keyring': 18.0.2(@metamask/keyring-api@21.5.0)
+      '@metamask/keyring-api': 21.5.0
       '@metamask/keyring-controller': 25.1.0
       '@metamask/keyring-internal-api': 9.1.1
-      '@metamask/keyring-utils': 3.1.0
+      '@metamask/keyring-utils': 3.2.0
       '@metamask/messenger': 0.3.0
       '@metamask/network-controller': 29.0.0(@babel/runtime@7.28.6)
-      '@metamask/snaps-controllers': 17.2.1(@babel/runtime@7.28.6)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/address-book-controller@7.0.1(@babel/runtime@7.28.6))(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-controllers@17.2.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(webextension-polyfill@0.12.0)
+      '@metamask/snaps-controllers': 17.2.1(@babel/runtime@7.28.6)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(webextension-polyfill@0.12.0)
       '@metamask/snaps-sdk': 10.3.0(webextension-polyfill@0.12.0)
       '@metamask/snaps-utils': 11.7.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0)
       '@metamask/superstruct': 3.2.1
-      '@metamask/utils': 11.9.0
+      '@metamask/utils': 11.10.0
+      deepmerge: 4.3.1
+      ethereum-cryptography: 2.2.1
+      immer: 9.0.21
+      lodash: 4.17.23
+      uuid: 8.3.2
+      webextension-polyfill: 0.12.0
+    transitivePeerDependencies:
+      - '@babel/runtime'
+      - '@metamask/snaps-execution-environments'
+      - '@metamask/transaction-controller'
+      - bare-abort-controller
+      - react-native-b4a
+      - supports-color
+
+  '@metamask/accounts-controller@36.0.1(@babel/runtime@7.28.6)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(webextension-polyfill@0.12.0)':
+    dependencies:
+      '@ethereumjs/util': 9.1.0
+      '@metamask/base-controller': 9.0.0
+      '@metamask/eth-snap-keyring': 19.0.0(@metamask/keyring-api@21.5.0)
+      '@metamask/keyring-api': 21.5.0
+      '@metamask/keyring-controller': 25.1.0
+      '@metamask/keyring-internal-api': 10.0.0
+      '@metamask/keyring-utils': 3.2.0
+      '@metamask/messenger': 0.3.0
+      '@metamask/network-controller': 30.0.0(@babel/runtime@7.28.6)
+      '@metamask/snaps-controllers': 17.2.1(@babel/runtime@7.28.6)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(webextension-polyfill@0.12.0)
+      '@metamask/snaps-sdk': 10.3.0(webextension-polyfill@0.12.0)
+      '@metamask/snaps-utils': 11.7.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0)
+      '@metamask/superstruct': 3.2.1
+      '@metamask/utils': 11.10.0
       deepmerge: 4.3.1
       ethereum-cryptography: 2.2.1
       immer: 9.0.21
@@ -10113,9 +10190,9 @@ snapshots:
   '@metamask/address-book-controller@7.0.1(@babel/runtime@7.28.6)':
     dependencies:
       '@metamask/base-controller': 9.0.0
-      '@metamask/controller-utils': 11.18.0(@babel/runtime@7.28.6)
+      '@metamask/controller-utils': 11.19.0(@babel/runtime@7.28.6)
       '@metamask/messenger': 0.3.0
-      '@metamask/utils': 11.9.0
+      '@metamask/utils': 11.10.0
     transitivePeerDependencies:
       - '@babel/runtime'
       - supports-color
@@ -10140,7 +10217,7 @@ snapshots:
 
   '@metamask/browser-passworder@6.0.0':
     dependencies:
-      '@metamask/utils': 11.9.0
+      '@metamask/utils': 11.10.0
     transitivePeerDependencies:
       - supports-color
 
@@ -10168,21 +10245,36 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@metamask/core-backend@5.1.0(@babel/runtime@7.28.6)(@metamask/address-book-controller@7.0.1(@babel/runtime@7.28.6))(@metamask/snaps-controllers@17.2.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/address-book-controller@7.0.1(@babel/runtime@7.28.6))(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-controllers@17.2.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0)':
+  '@metamask/controller-utils@11.19.0(@babel/runtime@7.28.6)':
     dependencies:
-      '@metamask/accounts-controller': 35.0.2(@babel/runtime@7.28.6)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/address-book-controller@7.0.1(@babel/runtime@7.28.6))(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-controllers@17.2.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(webextension-polyfill@0.12.0)
-      '@metamask/controller-utils': 11.18.0(@babel/runtime@7.28.6)
+      '@babel/runtime': 7.28.6
+      '@metamask/eth-query': 4.0.0
+      '@metamask/ethjs-unit': 0.3.0(@babel/runtime@7.28.6)
+      '@metamask/utils': 11.10.0
+      '@spruceid/siwe-parser': 2.1.0
+      '@types/bn.js': 5.2.0
+      bignumber.js: 9.3.1
+      bn.js: 5.2.3
+      cockatiel: 3.2.1
+      eth-ens-namehash: 2.0.8
+      fast-deep-equal: 3.1.3
+      lodash: 4.17.23
+    transitivePeerDependencies:
+      - supports-color
+
+  '@metamask/core-backend@5.1.1(@babel/runtime@7.28.6)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0)':
+    dependencies:
+      '@metamask/accounts-controller': 36.0.1(@babel/runtime@7.28.6)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(webextension-polyfill@0.12.0)
+      '@metamask/controller-utils': 11.19.0(@babel/runtime@7.28.6)
       '@metamask/keyring-controller': 25.1.0
       '@metamask/messenger': 0.3.0
-      '@metamask/profile-sync-controller': 27.0.0(@babel/runtime@7.28.6)(@metamask/address-book-controller@7.0.1(@babel/runtime@7.28.6))(@metamask/keyring-controller@25.1.0)(@metamask/snaps-controllers@17.2.1)(ethers@6.16.0)(webextension-polyfill@0.12.0)
-      '@metamask/utils': 11.9.0
+      '@metamask/profile-sync-controller': 27.1.0(@babel/runtime@7.28.6)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0)
+      '@metamask/utils': 11.10.0
       '@tanstack/query-core': 5.90.20
       uuid: 8.3.2
     transitivePeerDependencies:
       - '@babel/runtime'
-      - '@metamask/address-book-controller'
       - '@metamask/providers'
-      - '@metamask/snaps-controllers'
       - '@metamask/snaps-execution-environments'
       - '@metamask/transaction-controller'
       - bare-abort-controller
@@ -10198,12 +10290,12 @@ snapshots:
       eslint: 9.39.2
       globals: 15.15.0
 
-  '@metamask/eslint-config-jest@14.1.0(@metamask/eslint-config@14.1.0(eslint-config-prettier@9.1.2(eslint@9.39.2))(eslint-plugin-import-x@4.16.1(@typescript-eslint/utils@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint-import-resolver-node@0.3.9)(eslint@9.39.2))(eslint-plugin-jsdoc@50.8.0(eslint@9.39.2))(eslint-plugin-prettier@5.5.5(@types/eslint@9.6.1)(eslint-config-prettier@9.1.2(eslint@9.39.2))(eslint@9.39.2)(prettier@3.8.1))(eslint-plugin-promise@7.2.1(eslint@9.39.2))(eslint@9.39.2)(prettier@3.8.1))(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(eslint@9.39.2)':
+  '@metamask/eslint-config-jest@14.1.0(@metamask/eslint-config@14.1.0(eslint-config-prettier@9.1.2(eslint@9.39.2))(eslint-plugin-import-x@4.16.1(@typescript-eslint/utils@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint-import-resolver-node@0.3.9)(eslint@9.39.2))(eslint-plugin-jsdoc@50.8.0(eslint@9.39.2))(eslint-plugin-prettier@5.5.5(@types/eslint@9.6.1)(eslint-config-prettier@9.1.2(eslint@9.39.2))(eslint@9.39.2)(prettier@3.8.1))(eslint-plugin-promise@7.2.1(eslint@9.39.2))(eslint@9.39.2)(prettier@3.8.1))(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(eslint@9.39.2)':
     dependencies:
       '@eslint/js': 9.39.2
       '@metamask/eslint-config': 14.1.0(eslint-config-prettier@9.1.2(eslint@9.39.2))(eslint-plugin-import-x@4.16.1(@typescript-eslint/utils@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint-import-resolver-node@0.3.9)(eslint@9.39.2))(eslint-plugin-jsdoc@50.8.0(eslint@9.39.2))(eslint-plugin-prettier@5.5.5(@types/eslint@9.6.1)(eslint-config-prettier@9.1.2(eslint@9.39.2))(eslint@9.39.2)(prettier@3.8.1))(eslint-plugin-promise@7.2.1(eslint@9.39.2))(eslint@9.39.2)(prettier@3.8.1)
       eslint: 9.39.2
-      eslint-plugin-jest: 28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3)
+      eslint-plugin-jest: 28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3)
       globals: 15.15.0
 
   '@metamask/eslint-config-nodejs@14.0.0(@metamask/eslint-config@14.1.0(eslint-config-prettier@9.1.2(eslint@9.39.2))(eslint-plugin-import-x@4.16.1(@typescript-eslint/utils@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint-import-resolver-node@0.3.9)(eslint@9.39.2))(eslint-plugin-jsdoc@50.8.0(eslint@9.39.2))(eslint-plugin-prettier@5.5.5(@types/eslint@9.6.1)(eslint-config-prettier@9.1.2(eslint@9.39.2))(eslint@9.39.2)(prettier@3.8.1))(eslint-plugin-promise@7.2.1(eslint@9.39.2))(eslint@9.39.2)(prettier@3.8.1))(eslint-plugin-n@17.23.2(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)':
@@ -10241,7 +10333,7 @@ snapshots:
     dependencies:
       '@metamask/eth-json-rpc-provider': 6.0.0
       '@metamask/safe-event-emitter': 3.1.2
-      '@metamask/utils': 11.9.0
+      '@metamask/utils': 11.10.0
       json-rpc-random-id: 1.0.1
     transitivePeerDependencies:
       - supports-color
@@ -10252,11 +10344,11 @@ snapshots:
       '@ethereumjs/util': 9.1.0
       '@metamask/eth-sig-util': 8.2.0
       '@metamask/key-tree': 10.1.1
-      '@metamask/keyring-api': 21.3.0
-      '@metamask/keyring-utils': 3.1.0
+      '@metamask/keyring-api': 21.5.0
+      '@metamask/keyring-utils': 3.2.0
       '@metamask/scure-bip39': 2.1.1
       '@metamask/superstruct': 3.2.1
-      '@metamask/utils': 11.9.0
+      '@metamask/utils': 11.10.0
       ethereum-cryptography: 2.2.1
     transitivePeerDependencies:
       - supports-color
@@ -10264,9 +10356,9 @@ snapshots:
   '@metamask/eth-json-rpc-infura@10.3.0':
     dependencies:
       '@metamask/eth-json-rpc-provider': 5.0.1
-      '@metamask/json-rpc-engine': 10.2.1
+      '@metamask/json-rpc-engine': 10.2.2
       '@metamask/rpc-errors': 7.0.3
-      '@metamask/utils': 11.9.0
+      '@metamask/utils': 11.10.0
     transitivePeerDependencies:
       - supports-color
 
@@ -10275,11 +10367,11 @@ snapshots:
       '@metamask/eth-block-tracker': 15.0.1
       '@metamask/eth-json-rpc-provider': 6.0.0
       '@metamask/eth-sig-util': 8.2.0
-      '@metamask/json-rpc-engine': 10.2.1
+      '@metamask/json-rpc-engine': 10.2.2
       '@metamask/message-manager': 14.1.0(@babel/runtime@7.28.6)
       '@metamask/rpc-errors': 7.0.3
       '@metamask/superstruct': 3.2.1
-      '@metamask/utils': 11.9.0
+      '@metamask/utils': 11.10.0
       klona: 2.0.6
       pify: 5.0.0
       safe-stable-stringify: 2.5.0
@@ -10289,19 +10381,19 @@ snapshots:
 
   '@metamask/eth-json-rpc-provider@5.0.1':
     dependencies:
-      '@metamask/json-rpc-engine': 10.2.1
+      '@metamask/json-rpc-engine': 10.2.2
       '@metamask/rpc-errors': 7.0.3
       '@metamask/safe-event-emitter': 3.1.2
-      '@metamask/utils': 11.9.0
+      '@metamask/utils': 11.10.0
       uuid: 8.3.2
     transitivePeerDependencies:
       - supports-color
 
   '@metamask/eth-json-rpc-provider@6.0.0':
     dependencies:
-      '@metamask/json-rpc-engine': 10.2.1
+      '@metamask/json-rpc-engine': 10.2.2
       '@metamask/rpc-errors': 7.0.3
-      '@metamask/utils': 11.9.0
+      '@metamask/utils': 11.10.0
       nanoid: 3.3.11
     transitivePeerDependencies:
       - supports-color
@@ -10316,7 +10408,7 @@ snapshots:
       '@ethereumjs/rlp': 4.0.1
       '@ethereumjs/util': 8.1.0
       '@metamask/abi-utils': 3.0.0
-      '@metamask/utils': 11.9.0
+      '@metamask/utils': 11.10.0
       '@scure/base': 1.1.9
       ethereum-cryptography: 2.2.1
       tweetnacl: 1.0.3
@@ -10327,25 +10419,44 @@ snapshots:
     dependencies:
       '@ethereumjs/util': 9.1.0
       '@metamask/eth-sig-util': 8.2.0
-      '@metamask/utils': 11.9.0
+      '@metamask/utils': 11.10.0
       ethereum-cryptography: 2.2.1
       randombytes: 2.1.0
     transitivePeerDependencies:
       - supports-color
 
-  '@metamask/eth-snap-keyring@18.0.2(@metamask/keyring-api@21.3.0)':
+  '@metamask/eth-snap-keyring@18.0.2(@metamask/keyring-api@21.5.0)':
     dependencies:
       '@ethereumjs/tx': 5.4.0
       '@metamask/eth-sig-util': 8.2.0
-      '@metamask/keyring-api': 21.3.0
+      '@metamask/keyring-api': 21.5.0
       '@metamask/keyring-internal-api': 9.1.1
       '@metamask/keyring-internal-snap-client': 8.0.1
-      '@metamask/keyring-snap-sdk': 7.1.1(@metamask/keyring-api@21.3.0)
-      '@metamask/keyring-utils': 3.1.0
+      '@metamask/keyring-snap-sdk': 7.2.0(@metamask/keyring-api@21.5.0)
+      '@metamask/keyring-utils': 3.2.0
       '@metamask/messenger': 0.3.0
       '@metamask/superstruct': 3.2.1
-      '@metamask/utils': 11.9.0
+      '@metamask/utils': 11.10.0
       '@types/uuid': 9.0.8
+      uuid: 9.0.1
+    transitivePeerDependencies:
+      - '@metamask/providers'
+      - supports-color
+
+  '@metamask/eth-snap-keyring@19.0.0(@metamask/keyring-api@21.5.0)':
+    dependencies:
+      '@ethereumjs/tx': 5.4.0
+      '@metamask/eth-sig-util': 8.2.0
+      '@metamask/keyring-api': 21.5.0
+      '@metamask/keyring-internal-api': 10.0.0
+      '@metamask/keyring-internal-snap-client': 9.0.0
+      '@metamask/keyring-snap-sdk': 7.2.0(@metamask/keyring-api@21.5.0)
+      '@metamask/keyring-utils': 3.2.0
+      '@metamask/messenger': 0.3.0
+      '@metamask/superstruct': 3.2.1
+      '@metamask/utils': 11.10.0
+      '@types/uuid': 9.0.8
+      async-mutex: 0.5.0
       uuid: 9.0.1
     transitivePeerDependencies:
       - '@metamask/providers'
@@ -10369,7 +10480,7 @@ snapshots:
       '@babel/runtime': 7.28.6
       '@metamask/ethjs-util': 0.3.0(@babel/runtime@7.28.6)
       '@metamask/number-to-bn': 1.7.1
-      bn.js: 5.2.2
+      bn.js: 5.2.3
       ethjs-schema: 0.2.1
       is-hex-prefixed: 1.0.0
       strip-hex-prefix: 1.0.0
@@ -10398,19 +10509,19 @@ snapshots:
       is-hex-prefixed: 1.0.0
       strip-hex-prefix: 1.0.0
 
-  '@metamask/gas-fee-controller@26.0.2(@babel/runtime@7.28.6)':
+  '@metamask/gas-fee-controller@26.0.3(@babel/runtime@7.28.6)':
     dependencies:
       '@babel/runtime': 7.28.6
       '@metamask/base-controller': 9.0.0
-      '@metamask/controller-utils': 11.18.0(@babel/runtime@7.28.6)
+      '@metamask/controller-utils': 11.19.0(@babel/runtime@7.28.6)
       '@metamask/eth-query': 4.0.0
       '@metamask/ethjs-unit': 0.3.0(@babel/runtime@7.28.6)
-      '@metamask/network-controller': 29.0.0(@babel/runtime@7.28.6)
-      '@metamask/polling-controller': 16.0.2(@babel/runtime@7.28.6)
-      '@metamask/utils': 11.9.0
+      '@metamask/network-controller': 30.0.0(@babel/runtime@7.28.6)
+      '@metamask/polling-controller': 16.0.3(@babel/runtime@7.28.6)
+      '@metamask/utils': 11.10.0
       '@types/bn.js': 5.2.0
       '@types/uuid': 8.3.4
-      bn.js: 5.2.2
+      bn.js: 5.2.3
       uuid: 8.3.2
     transitivePeerDependencies:
       - supports-color
@@ -10420,6 +10531,17 @@ snapshots:
       '@metamask/rpc-errors': 7.0.3
       '@metamask/safe-event-emitter': 3.1.2
       '@metamask/utils': 11.9.0
+      '@types/deep-freeze-strict': 1.1.2
+      deep-freeze-strict: 1.1.1
+      klona: 2.0.6
+    transitivePeerDependencies:
+      - supports-color
+
+  '@metamask/json-rpc-engine@10.2.2':
+    dependencies:
+      '@metamask/rpc-errors': 7.0.3
+      '@metamask/safe-event-emitter': 3.1.2
+      '@metamask/utils': 11.10.0
       '@types/deep-freeze-strict': 1.1.2
       deep-freeze-strict: 1.1.1
       klona: 2.0.6
@@ -10445,12 +10567,17 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@metamask/keyring-api@21.3.0':
+  '@metamask/keyring-api@21.5.0':
     dependencies:
-      '@metamask/keyring-utils': 3.1.0
+      '@ethereumjs/tx': 5.4.0
+      '@metamask/eth-sig-util': 8.2.0
+      '@metamask/keyring-utils': 3.2.0
       '@metamask/superstruct': 3.2.1
-      '@metamask/utils': 11.9.0
+      '@metamask/utils': 11.10.0
+      '@types/uuid': 9.0.8
+      async-mutex: 0.5.0
       bitcoin-address-validation: 2.2.3
+      uuid: 9.0.1
     transitivePeerDependencies:
       - supports-color
 
@@ -10462,10 +10589,10 @@ snapshots:
       '@metamask/eth-hd-keyring': 13.1.0
       '@metamask/eth-sig-util': 8.2.0
       '@metamask/eth-simple-keyring': 11.0.0
-      '@metamask/keyring-api': 21.3.0
+      '@metamask/keyring-api': 21.5.0
       '@metamask/keyring-internal-api': 9.1.1
       '@metamask/messenger': 0.3.0
-      '@metamask/utils': 11.9.0
+      '@metamask/utils': 11.10.0
       async-mutex: 0.5.0
       ethereumjs-wallet: 1.0.2
       immer: 9.0.21
@@ -10474,29 +10601,48 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  '@metamask/keyring-internal-api@10.0.0':
+    dependencies:
+      '@metamask/keyring-api': 21.5.0
+      '@metamask/keyring-utils': 3.2.0
+      '@metamask/superstruct': 3.2.1
+    transitivePeerDependencies:
+      - supports-color
+
   '@metamask/keyring-internal-api@9.1.1':
     dependencies:
-      '@metamask/keyring-api': 21.3.0
-      '@metamask/keyring-utils': 3.1.0
+      '@metamask/keyring-api': 21.5.0
+      '@metamask/keyring-utils': 3.2.0
       '@metamask/superstruct': 3.2.1
     transitivePeerDependencies:
       - supports-color
 
   '@metamask/keyring-internal-snap-client@8.0.1':
     dependencies:
-      '@metamask/keyring-api': 21.3.0
+      '@metamask/keyring-api': 21.5.0
       '@metamask/keyring-internal-api': 9.1.1
-      '@metamask/keyring-snap-client': 8.1.1
-      '@metamask/keyring-utils': 3.1.0
+      '@metamask/keyring-snap-client': 8.2.0
+      '@metamask/keyring-utils': 3.2.0
       '@metamask/messenger': 0.3.0
     transitivePeerDependencies:
       - '@metamask/providers'
       - supports-color
 
-  '@metamask/keyring-snap-client@8.1.1':
+  '@metamask/keyring-internal-snap-client@9.0.0':
     dependencies:
-      '@metamask/keyring-api': 21.3.0
-      '@metamask/keyring-utils': 3.1.0
+      '@metamask/keyring-api': 21.5.0
+      '@metamask/keyring-internal-api': 10.0.0
+      '@metamask/keyring-snap-client': 8.2.0
+      '@metamask/keyring-utils': 3.2.0
+      '@metamask/messenger': 0.3.0
+    transitivePeerDependencies:
+      - '@metamask/providers'
+      - supports-color
+
+  '@metamask/keyring-snap-client@8.2.0':
+    dependencies:
+      '@metamask/keyring-api': 21.5.0
+      '@metamask/keyring-utils': 3.2.0
       '@metamask/superstruct': 3.2.1
       '@types/uuid': 9.0.8
       uuid: 9.0.1
@@ -10504,22 +10650,22 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@metamask/keyring-snap-sdk@7.1.1(@metamask/keyring-api@21.3.0)':
+  '@metamask/keyring-snap-sdk@7.2.0(@metamask/keyring-api@21.5.0)':
     dependencies:
-      '@metamask/keyring-api': 21.3.0
-      '@metamask/keyring-utils': 3.1.0
-      '@metamask/snaps-sdk': 9.3.0(webextension-polyfill@0.12.0)
+      '@metamask/keyring-api': 21.5.0
+      '@metamask/keyring-utils': 3.2.0
+      '@metamask/snaps-sdk': 10.4.0(webextension-polyfill@0.12.0)
       '@metamask/superstruct': 3.2.1
-      '@metamask/utils': 11.9.0
+      '@metamask/utils': 11.10.0
       webextension-polyfill: 0.12.0
     transitivePeerDependencies:
       - supports-color
 
-  '@metamask/keyring-utils@3.1.0':
+  '@metamask/keyring-utils@3.2.0':
     dependencies:
       '@ethereumjs/tx': 5.4.0
       '@metamask/superstruct': 3.2.1
-      '@metamask/utils': 11.9.0
+      '@metamask/utils': 11.10.0
       bitcoin-address-validation: 2.2.3
     transitivePeerDependencies:
       - supports-color
@@ -10527,10 +10673,10 @@ snapshots:
   '@metamask/message-manager@14.1.0(@babel/runtime@7.28.6)':
     dependencies:
       '@metamask/base-controller': 9.0.0
-      '@metamask/controller-utils': 11.18.0(@babel/runtime@7.28.6)
+      '@metamask/controller-utils': 11.19.0(@babel/runtime@7.28.6)
       '@metamask/eth-sig-util': 8.2.0
       '@metamask/messenger': 0.3.0
-      '@metamask/utils': 11.9.0
+      '@metamask/utils': 11.10.0
       '@types/uuid': 8.3.4
       jsonschema: 1.5.0
       uuid: 8.3.2
@@ -10546,17 +10692,43 @@ snapshots:
     dependencies:
       '@metamask/base-controller': 9.0.0
       '@metamask/connectivity-controller': 0.1.0
-      '@metamask/controller-utils': 11.18.0(@babel/runtime@7.28.6)
+      '@metamask/controller-utils': 11.19.0(@babel/runtime@7.28.6)
       '@metamask/eth-block-tracker': 15.0.1
       '@metamask/eth-json-rpc-infura': 10.3.0
       '@metamask/eth-json-rpc-middleware': 23.1.0(@babel/runtime@7.28.6)
       '@metamask/eth-json-rpc-provider': 6.0.0
       '@metamask/eth-query': 4.0.0
-      '@metamask/json-rpc-engine': 10.2.1
+      '@metamask/json-rpc-engine': 10.2.2
       '@metamask/messenger': 0.3.0
       '@metamask/rpc-errors': 7.0.3
       '@metamask/swappable-obj-proxy': 2.3.0
-      '@metamask/utils': 11.9.0
+      '@metamask/utils': 11.10.0
+      async-mutex: 0.5.0
+      fast-deep-equal: 3.1.3
+      immer: 9.0.21
+      loglevel: 1.9.2
+      reselect: 5.1.1
+      uri-js: 4.4.1
+      uuid: 8.3.2
+    transitivePeerDependencies:
+      - '@babel/runtime'
+      - supports-color
+
+  '@metamask/network-controller@30.0.0(@babel/runtime@7.28.6)':
+    dependencies:
+      '@metamask/base-controller': 9.0.0
+      '@metamask/connectivity-controller': 0.1.0
+      '@metamask/controller-utils': 11.19.0(@babel/runtime@7.28.6)
+      '@metamask/eth-block-tracker': 15.0.1
+      '@metamask/eth-json-rpc-infura': 10.3.0
+      '@metamask/eth-json-rpc-middleware': 23.1.0(@babel/runtime@7.28.6)
+      '@metamask/eth-json-rpc-provider': 6.0.0
+      '@metamask/eth-query': 4.0.0
+      '@metamask/json-rpc-engine': 10.2.2
+      '@metamask/messenger': 0.3.0
+      '@metamask/rpc-errors': 7.0.3
+      '@metamask/swappable-obj-proxy': 2.3.0
+      '@metamask/utils': 11.10.0
       async-mutex: 0.5.0
       fast-deep-equal: 3.1.3
       immer: 9.0.21
@@ -10603,12 +10775,12 @@ snapshots:
       - '@babel/runtime'
       - supports-color
 
-  '@metamask/phishing-controller@16.1.0(@babel/runtime@7.28.6)(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/address-book-controller@7.0.1(@babel/runtime@7.28.6))(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-controllers@17.2.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))':
+  '@metamask/phishing-controller@16.1.0(@babel/runtime@7.28.6)(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))':
     dependencies:
       '@metamask/base-controller': 9.0.0
       '@metamask/controller-utils': 11.18.0(@babel/runtime@7.28.6)
       '@metamask/messenger': 0.3.0
-      '@metamask/transaction-controller': 62.14.0(@babel/runtime@7.28.6)(@metamask/address-book-controller@7.0.1(@babel/runtime@7.28.6))(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-controllers@17.2.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0)
+      '@metamask/transaction-controller': 62.14.0(@babel/runtime@7.28.6)(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0)
       '@noble/hashes': 1.8.0
       '@types/punycode': 2.1.4
       ethereum-cryptography: 2.2.1
@@ -10618,12 +10790,12 @@ snapshots:
       - '@babel/runtime'
       - supports-color
 
-  '@metamask/polling-controller@16.0.2(@babel/runtime@7.28.6)':
+  '@metamask/polling-controller@16.0.3(@babel/runtime@7.28.6)':
     dependencies:
       '@metamask/base-controller': 9.0.0
-      '@metamask/controller-utils': 11.18.0(@babel/runtime@7.28.6)
-      '@metamask/network-controller': 29.0.0(@babel/runtime@7.28.6)
-      '@metamask/utils': 11.9.0
+      '@metamask/controller-utils': 11.19.0(@babel/runtime@7.28.6)
+      '@metamask/network-controller': 30.0.0(@babel/runtime@7.28.6)
+      '@metamask/utils': 11.10.0
       '@types/uuid': 8.3.4
       fast-json-stable-stringify: 2.1.0
       uuid: 8.3.2
@@ -10638,16 +10810,16 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@metamask/profile-sync-controller@27.0.0(@babel/runtime@7.28.6)(@metamask/address-book-controller@7.0.1(@babel/runtime@7.28.6))(@metamask/keyring-controller@25.1.0)(@metamask/snaps-controllers@17.2.1)(ethers@6.16.0)(webextension-polyfill@0.12.0)':
+  '@metamask/profile-sync-controller@27.1.0(@babel/runtime@7.28.6)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0)':
     dependencies:
       '@metamask/address-book-controller': 7.0.1(@babel/runtime@7.28.6)
       '@metamask/base-controller': 9.0.0
       '@metamask/keyring-controller': 25.1.0
       '@metamask/messenger': 0.3.0
-      '@metamask/snaps-controllers': 17.2.1(@babel/runtime@7.28.6)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/address-book-controller@7.0.1(@babel/runtime@7.28.6))(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-controllers@17.2.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(webextension-polyfill@0.12.0)
-      '@metamask/snaps-sdk': 9.3.0(webextension-polyfill@0.12.0)
+      '@metamask/snaps-controllers': 17.2.1(@babel/runtime@7.28.6)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(webextension-polyfill@0.12.0)
+      '@metamask/snaps-sdk': 10.3.0(webextension-polyfill@0.12.0)
       '@metamask/snaps-utils': 11.7.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0)
-      '@metamask/utils': 11.9.0
+      '@metamask/utils': 11.10.0
       '@noble/ciphers': 1.3.0
       '@noble/hashes': 1.8.0
       immer: 9.0.21
@@ -10656,7 +10828,11 @@ snapshots:
       webextension-polyfill: 0.12.0
     transitivePeerDependencies:
       - '@babel/runtime'
+      - '@metamask/snaps-execution-environments'
+      - '@metamask/transaction-controller'
+      - bare-abort-controller
       - ethers
+      - react-native-b4a
       - supports-color
 
   '@metamask/providers@22.1.1(webextension-polyfill@0.12.0)':
@@ -10679,9 +10855,9 @@ snapshots:
   '@metamask/remote-feature-flag-controller@4.0.0(@babel/runtime@7.28.6)':
     dependencies:
       '@metamask/base-controller': 9.0.0
-      '@metamask/controller-utils': 11.18.0(@babel/runtime@7.28.6)
+      '@metamask/controller-utils': 11.19.0(@babel/runtime@7.28.6)
       '@metamask/messenger': 0.3.0
-      '@metamask/utils': 11.9.0
+      '@metamask/utils': 11.10.0
       uuid: 8.3.2
     transitivePeerDependencies:
       - '@babel/runtime'
@@ -10760,7 +10936,7 @@ snapshots:
       - webextension-polyfill
       - webpack-cli
 
-  '@metamask/snaps-controllers@17.2.1(@babel/runtime@7.28.6)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/address-book-controller@7.0.1(@babel/runtime@7.28.6))(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-controllers@17.2.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(webextension-polyfill@0.12.0)':
+  '@metamask/snaps-controllers@17.2.1(@babel/runtime@7.28.6)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(webextension-polyfill@0.12.0)':
     dependencies:
       '@metamask/approval-controller': 8.0.0
       '@metamask/base-controller': 9.0.0
@@ -10770,7 +10946,7 @@ snapshots:
       '@metamask/messenger': 0.3.0
       '@metamask/object-multiplex': 2.1.0
       '@metamask/permission-controller': 12.2.0(@babel/runtime@7.28.6)
-      '@metamask/phishing-controller': 16.1.0(@babel/runtime@7.28.6)(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/address-book-controller@7.0.1(@babel/runtime@7.28.6))(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-controllers@17.2.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))
+      '@metamask/phishing-controller': 16.1.0(@babel/runtime@7.28.6)(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))
       '@metamask/post-message-stream': 10.0.0
       '@metamask/rpc-errors': 7.0.3
       '@metamask/snaps-registry': 4.0.0
@@ -10819,14 +10995,14 @@ snapshots:
       - supports-color
       - webextension-polyfill
 
-  '@metamask/snaps-jest@9.8.0(@babel/runtime@7.28.6)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/address-book-controller@7.0.1(@babel/runtime@7.28.6))(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-controllers@17.2.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(react@18.3.1)(webextension-polyfill@0.12.0)':
+  '@metamask/snaps-jest@9.8.0(@babel/runtime@7.28.6)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(react@18.3.1)(webextension-polyfill@0.12.0)':
     dependencies:
       '@jest/environment': 29.7.0
       '@jest/expect': 29.7.0
       '@jest/globals': 29.7.0
-      '@metamask/snaps-controllers': 17.2.1(@babel/runtime@7.28.6)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/address-book-controller@7.0.1(@babel/runtime@7.28.6))(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-controllers@17.2.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(webextension-polyfill@0.12.0)
+      '@metamask/snaps-controllers': 17.2.1(@babel/runtime@7.28.6)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(webextension-polyfill@0.12.0)
       '@metamask/snaps-sdk': 10.3.0(webextension-polyfill@0.12.0)
-      '@metamask/snaps-simulation': 3.8.0(@babel/runtime@7.28.6)(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/address-book-controller@7.0.1(@babel/runtime@7.28.6))(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-controllers@17.2.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(react@18.3.1)(webextension-polyfill@0.12.0)
+      '@metamask/snaps-simulation': 3.8.0(@babel/runtime@7.28.6)(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(react@18.3.1)(webextension-polyfill@0.12.0)
       '@metamask/superstruct': 3.2.1
       '@metamask/utils': 11.9.0
       express: 5.2.1
@@ -10897,27 +11073,16 @@ snapshots:
       - supports-color
       - webextension-polyfill
 
-  '@metamask/snaps-sdk@9.3.0(webextension-polyfill@0.12.0)':
-    dependencies:
-      '@metamask/key-tree': 10.1.1
-      '@metamask/providers': 22.1.1(webextension-polyfill@0.12.0)
-      '@metamask/rpc-errors': 7.0.3
-      '@metamask/superstruct': 3.2.1
-      '@metamask/utils': 11.9.0
-    transitivePeerDependencies:
-      - supports-color
-      - webextension-polyfill
-
-  '@metamask/snaps-simulation@3.8.0(@babel/runtime@7.28.6)(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/address-book-controller@7.0.1(@babel/runtime@7.28.6))(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-controllers@17.2.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(react@18.3.1)(webextension-polyfill@0.12.0)':
+  '@metamask/snaps-simulation@3.8.0(@babel/runtime@7.28.6)(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(react@18.3.1)(webextension-polyfill@0.12.0)':
     dependencies:
       '@metamask/json-rpc-engine': 10.2.1
       '@metamask/json-rpc-middleware-stream': 8.0.8
       '@metamask/key-tree': 10.1.1
       '@metamask/messenger': 0.3.0
       '@metamask/permission-controller': 12.2.0(@babel/runtime@7.28.6)
-      '@metamask/phishing-controller': 16.1.0(@babel/runtime@7.28.6)(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/address-book-controller@7.0.1(@babel/runtime@7.28.6))(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-controllers@17.2.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))
+      '@metamask/phishing-controller': 16.1.0(@babel/runtime@7.28.6)(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))
       '@metamask/rpc-errors': 7.0.3
-      '@metamask/snaps-controllers': 17.2.1(@babel/runtime@7.28.6)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/address-book-controller@7.0.1(@babel/runtime@7.28.6))(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-controllers@17.2.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(webextension-polyfill@0.12.0)
+      '@metamask/snaps-controllers': 17.2.1(@babel/runtime@7.28.6)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(webextension-polyfill@0.12.0)
       '@metamask/snaps-execution-environments': 10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0)
       '@metamask/snaps-rpc-methods': 14.3.0(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0)
       '@metamask/snaps-sdk': 10.3.0(webextension-polyfill@0.12.0)
@@ -11021,7 +11186,7 @@ snapshots:
 
   '@metamask/swappable-obj-proxy@2.3.0': {}
 
-  '@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/address-book-controller@7.0.1(@babel/runtime@7.28.6))(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-controllers@17.2.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0)':
+  '@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0)':
     dependencies:
       '@babel/runtime': 7.28.6
       '@ethereumjs/common': 4.4.0
@@ -11031,32 +11196,30 @@ snapshots:
       '@ethersproject/contracts': 5.8.0
       '@ethersproject/providers': 5.8.0
       '@ethersproject/wallet': 5.8.0
-      '@metamask/accounts-controller': 35.0.2(@babel/runtime@7.28.6)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/address-book-controller@7.0.1(@babel/runtime@7.28.6))(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-controllers@17.2.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(webextension-polyfill@0.12.0)
+      '@metamask/accounts-controller': 35.0.2(@babel/runtime@7.28.6)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(webextension-polyfill@0.12.0)
       '@metamask/approval-controller': 8.0.0
       '@metamask/base-controller': 9.0.0
-      '@metamask/controller-utils': 11.18.0(@babel/runtime@7.28.6)
-      '@metamask/core-backend': 5.1.0(@babel/runtime@7.28.6)(@metamask/address-book-controller@7.0.1(@babel/runtime@7.28.6))(@metamask/snaps-controllers@17.2.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/address-book-controller@7.0.1(@babel/runtime@7.28.6))(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-controllers@17.2.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0)
+      '@metamask/controller-utils': 11.19.0(@babel/runtime@7.28.6)
+      '@metamask/core-backend': 5.1.1(@babel/runtime@7.28.6)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(@metamask/transaction-controller@62.14.0(@babel/runtime@7.28.6)(@metamask/eth-block-tracker@15.0.1)(@metamask/snaps-execution-environments@10.4.1(@babel/runtime@7.28.6)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0))(ethers@6.16.0)(webextension-polyfill@0.12.0)
       '@metamask/eth-block-tracker': 15.0.1
       '@metamask/eth-query': 4.0.0
-      '@metamask/gas-fee-controller': 26.0.2(@babel/runtime@7.28.6)
+      '@metamask/gas-fee-controller': 26.0.3(@babel/runtime@7.28.6)
       '@metamask/messenger': 0.3.0
       '@metamask/metamask-eth-abis': 3.1.1
       '@metamask/network-controller': 29.0.0(@babel/runtime@7.28.6)
       '@metamask/nonce-tracker': 6.1.0
       '@metamask/remote-feature-flag-controller': 4.0.0(@babel/runtime@7.28.6)
       '@metamask/rpc-errors': 7.0.3
-      '@metamask/utils': 11.9.0
+      '@metamask/utils': 11.10.0
       async-mutex: 0.5.0
       bignumber.js: 9.3.1
-      bn.js: 5.2.2
+      bn.js: 5.2.3
       eth-method-registry: 4.0.0(@babel/runtime@7.28.6)
       fast-json-patch: 3.1.1
       lodash: 4.17.23
       uuid: 8.3.2
     transitivePeerDependencies:
-      - '@metamask/address-book-controller'
       - '@metamask/providers'
-      - '@metamask/snaps-controllers'
       - '@metamask/snaps-execution-environments'
       - bare-abort-controller
       - bufferutil
@@ -11065,6 +11228,22 @@ snapshots:
       - supports-color
       - utf-8-validate
       - webextension-polyfill
+
+  '@metamask/utils@11.10.0':
+    dependencies:
+      '@ethereumjs/tx': 4.2.0
+      '@metamask/superstruct': 3.2.1
+      '@noble/hashes': 1.8.0
+      '@scure/base': 1.2.6
+      '@types/debug': 4.1.12
+      '@types/lodash': 4.17.23
+      debug: 4.4.3(supports-color@5.5.0)
+      lodash: 4.17.23
+      pony-cause: 2.1.11
+      semver: 7.7.4
+      uuid: 9.0.1
+    transitivePeerDependencies:
+      - supports-color
 
   '@metamask/utils@11.9.0':
     dependencies:
@@ -11920,11 +12099,15 @@ snapshots:
     dependencies:
       undici-types: 7.16.0
 
+  '@types/node@25.3.0':
+    dependencies:
+      undici-types: 7.18.2
+
   '@types/parse-json@4.0.2': {}
 
   '@types/pbkdf2@3.1.2':
     dependencies:
-      '@types/node': 25.2.0
+      '@types/node': 25.3.0
 
   '@types/prop-types@15.7.15': {}
 
@@ -11952,7 +12135,7 @@ snapshots:
 
   '@types/secp256k1@4.0.7':
     dependencies:
-      '@types/node': 25.2.0
+      '@types/node': 25.3.0
 
   '@types/semver@7.7.1': {}
 
@@ -12663,12 +12846,12 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  babel-plugin-remove-graphql-queries@5.16.0(@babel/core@7.29.0)(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3)):
+  babel-plugin-remove-graphql-queries@5.16.0(@babel/core@7.29.0)(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3)):
     dependencies:
       '@babel/core': 7.29.0
       '@babel/runtime': 7.28.6
       '@babel/types': 7.29.0
-      gatsby: 5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3)
+      gatsby: 5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3)
       gatsby-core-utils: 4.16.0
 
   babel-plugin-styled-components@2.1.4(@babel/core@7.29.0)(styled-components@5.3.3(@babel/core@7.29.0)(react-dom@18.3.1(react@18.3.1))(react-is@18.3.1)(react@18.3.1))(supports-color@5.5.0):
@@ -12855,6 +13038,8 @@ snapshots:
   bn.js@5.2.1: {}
 
   bn.js@5.2.2: {}
+
+  bn.js@5.2.3: {}
 
   body-parser@1.20.4:
     dependencies:
@@ -13422,6 +13607,22 @@ snapshots:
       - babel-plugin-macros
       - supports-color
       - ts-node
+
+  create-jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0):
+    dependencies:
+      '@jest/types': 29.6.3
+      chalk: 4.1.2
+      exit: 0.1.2
+      graceful-fs: 4.2.11
+      jest-config: 29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0)
+      jest-util: 29.7.0
+      prompts: 2.4.2
+    transitivePeerDependencies:
+      - '@types/node'
+      - babel-plugin-macros
+      - supports-color
+      - ts-node
+    optional: true
 
   cron-parser@4.9.0:
     dependencies:
@@ -14023,7 +14224,7 @@ snapshots:
     dependencies:
       eslint: 9.39.2
 
-  eslint-config-react-app@6.0.0(@typescript-eslint/eslint-plugin@5.62.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@5.7.3))(eslint@7.32.0)(typescript@5.7.3))(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@5.7.3))(babel-eslint@10.1.0(eslint@9.39.2))(eslint-plugin-flowtype@5.10.0(eslint@7.32.0))(eslint-plugin-import@2.32.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@5.7.3))(eslint-import-resolver-typescript@3.10.1)(eslint@7.32.0))(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(eslint-plugin-jsx-a11y@6.10.2(eslint@7.32.0))(eslint-plugin-react-hooks@4.6.2(eslint@7.32.0))(eslint-plugin-react@7.37.5(eslint@7.32.0))(eslint@7.32.0)(typescript@5.7.3):
+  eslint-config-react-app@6.0.0(@typescript-eslint/eslint-plugin@5.62.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@5.7.3))(eslint@7.32.0)(typescript@5.7.3))(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@5.7.3))(babel-eslint@10.1.0(eslint@9.39.2))(eslint-plugin-flowtype@5.10.0(eslint@7.32.0))(eslint-plugin-import@2.32.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@5.7.3))(eslint-import-resolver-typescript@3.10.1)(eslint@7.32.0))(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(eslint-plugin-jsx-a11y@6.10.2(eslint@7.32.0))(eslint-plugin-react-hooks@4.6.2(eslint@7.32.0))(eslint-plugin-react@7.37.5(eslint@7.32.0))(eslint@7.32.0)(typescript@5.7.3):
     dependencies:
       '@typescript-eslint/eslint-plugin': 5.62.0(@typescript-eslint/parser@5.62.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3)
       '@typescript-eslint/parser': 5.62.0(eslint@9.39.2)(typescript@5.7.3)
@@ -14036,7 +14237,7 @@ snapshots:
       eslint-plugin-react: 7.37.5(eslint@9.39.2)
       eslint-plugin-react-hooks: 4.6.2(eslint@9.39.2)
     optionalDependencies:
-      eslint-plugin-jest: 28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3)
+      eslint-plugin-jest: 28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3)
       typescript: 5.7.3
 
   eslint-import-context@0.1.9(unrs-resolver@1.11.1):
@@ -14183,13 +14384,13 @@ snapshots:
       - supports-color
     optional: true
 
-  eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3):
+  eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3):
     dependencies:
       '@typescript-eslint/utils': 8.54.0(eslint@9.39.2)(typescript@5.7.3)
       eslint: 9.39.2
     optionalDependencies:
       '@typescript-eslint/eslint-plugin': 8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3)
-      jest: 29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0)
+      jest: 29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0)
     transitivePeerDependencies:
       - supports-color
       - typescript
@@ -14478,7 +14679,7 @@ snapshots:
   ethereumjs-util@7.1.5:
     dependencies:
       '@types/bn.js': 5.2.0
-      bn.js: 5.2.2
+      bn.js: 5.2.3
       create-hash: 1.2.0
       ethereum-cryptography: 0.1.3
       rlp: 2.2.7
@@ -15031,12 +15232,12 @@ snapshots:
       '@parcel/transformer-js': 2.8.3(@parcel/core@2.8.3)
       '@parcel/transformer-json': 2.8.3(@parcel/core@2.8.3)
 
-  gatsby-plugin-manifest@5.16.0(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3))(graphql@16.12.0):
+  gatsby-plugin-manifest@5.16.0(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3))(graphql@16.12.0):
     dependencies:
       '@babel/runtime': 7.28.6
-      gatsby: 5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3)
+      gatsby: 5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3)
       gatsby-core-utils: 4.16.0
-      gatsby-plugin-utils: 4.16.0(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3))(graphql@16.12.0)
+      gatsby-plugin-utils: 4.16.0(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3))(graphql@16.12.0)
       semver: 7.7.3
       sharp: 0.32.6
     transitivePeerDependencies:
@@ -15045,7 +15246,7 @@ snapshots:
       - graphql
       - react-native-b4a
 
-  gatsby-plugin-page-creator@5.16.0(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3))(graphql@16.12.0):
+  gatsby-plugin-page-creator@5.16.0(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3))(graphql@16.12.0):
     dependencies:
       '@babel/runtime': 7.28.6
       '@babel/traverse': 7.29.0(supports-color@5.5.0)
@@ -15053,10 +15254,10 @@ snapshots:
       chokidar: 3.6.0
       fs-exists-cached: 1.0.0
       fs-extra: 11.3.3
-      gatsby: 5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3)
+      gatsby: 5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3)
       gatsby-core-utils: 4.16.0
       gatsby-page-utils: 3.16.0
-      gatsby-plugin-utils: 4.16.0(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3))(graphql@16.12.0)
+      gatsby-plugin-utils: 4.16.0(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3))(graphql@16.12.0)
       globby: 11.1.0
       lodash: 4.17.23
     transitivePeerDependencies:
@@ -15066,21 +15267,21 @@ snapshots:
       - react-native-b4a
       - supports-color
 
-  gatsby-plugin-styled-components@6.16.0(babel-plugin-styled-components@2.1.4(@babel/core@7.29.0)(styled-components@5.3.3(@babel/core@7.29.0)(react-dom@18.3.1(react@18.3.1))(react-is@18.3.1)(react@18.3.1)))(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@5.3.3(@babel/core@7.29.0)(react-dom@18.3.1(react@18.3.1))(react-is@18.3.1)(react@18.3.1)):
+  gatsby-plugin-styled-components@6.16.0(babel-plugin-styled-components@2.1.4(@babel/core@7.29.0)(styled-components@5.3.3(@babel/core@7.29.0)(react-dom@18.3.1(react@18.3.1))(react-is@18.3.1)(react@18.3.1)))(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@5.3.3(@babel/core@7.29.0)(react-dom@18.3.1(react@18.3.1))(react-is@18.3.1)(react@18.3.1)):
     dependencies:
       '@babel/runtime': 7.28.6
       babel-plugin-styled-components: 2.1.4(@babel/core@7.29.0)(styled-components@5.3.3(@babel/core@7.29.0)(react-dom@18.3.1(react@18.3.1))(react-is@18.3.1)(react@18.3.1))(supports-color@5.5.0)
-      gatsby: 5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3)
+      gatsby: 5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3)
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
       styled-components: 5.3.3(@babel/core@7.29.0)(react-dom@18.3.1(react@18.3.1))(react-is@18.3.1)(react@18.3.1)
 
-  gatsby-plugin-svgr@3.0.0-beta.0(@svgr/webpack@6.5.1)(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3)):
+  gatsby-plugin-svgr@3.0.0-beta.0(@svgr/webpack@6.5.1)(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3)):
     dependencies:
       '@svgr/webpack': 6.5.1
-      gatsby: 5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3)
+      gatsby: 5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3)
 
-  gatsby-plugin-typescript@5.16.0(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3)):
+  gatsby-plugin-typescript@5.16.0(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3)):
     dependencies:
       '@babel/core': 7.29.0
       '@babel/plugin-proposal-nullish-coalescing-operator': 7.18.6(@babel/core@7.29.0)
@@ -15088,17 +15289,17 @@ snapshots:
       '@babel/plugin-proposal-optional-chaining': 7.21.0(@babel/core@7.29.0)
       '@babel/preset-typescript': 7.28.5(@babel/core@7.29.0)
       '@babel/runtime': 7.28.6
-      babel-plugin-remove-graphql-queries: 5.16.0(@babel/core@7.29.0)(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3))
-      gatsby: 5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3)
+      babel-plugin-remove-graphql-queries: 5.16.0(@babel/core@7.29.0)(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3))
+      gatsby: 5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3)
     transitivePeerDependencies:
       - supports-color
 
-  gatsby-plugin-utils@4.16.0(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3))(graphql@16.12.0):
+  gatsby-plugin-utils@4.16.0(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3))(graphql@16.12.0):
     dependencies:
       '@babel/runtime': 7.28.6
       fastq: 1.20.1
       fs-extra: 11.3.3
-      gatsby: 5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3)
+      gatsby: 5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3)
       gatsby-core-utils: 4.16.0
       gatsby-sharp: 1.16.0
       graphql: 16.12.0
@@ -15142,7 +15343,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3):
+  gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3):
     dependencies:
       '@babel/code-frame': 7.29.0
       '@babel/core': 7.29.0
@@ -15183,7 +15384,7 @@ snapshots:
       babel-loader: 8.4.1(@babel/core@7.29.0)(webpack@5.98.0)
       babel-plugin-add-module-exports: 1.0.4
       babel-plugin-dynamic-import-node: 2.3.3
-      babel-plugin-remove-graphql-queries: 5.16.0(@babel/core@7.29.0)(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3))
+      babel-plugin-remove-graphql-queries: 5.16.0(@babel/core@7.29.0)(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3))
       babel-preset-gatsby: 3.16.0(@babel/core@7.29.0)(core-js@3.48.0)
       better-opn: 2.1.1
       bluebird: 3.7.2
@@ -15208,7 +15409,7 @@ snapshots:
       enhanced-resolve: 5.19.0
       error-stack-parser: 2.1.4
       eslint: 7.32.0
-      eslint-config-react-app: 6.0.0(@typescript-eslint/eslint-plugin@5.62.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@5.7.3))(eslint@7.32.0)(typescript@5.7.3))(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@5.7.3))(babel-eslint@10.1.0(eslint@9.39.2))(eslint-plugin-flowtype@5.10.0(eslint@7.32.0))(eslint-plugin-import@2.32.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@5.7.3))(eslint-import-resolver-typescript@3.10.1)(eslint@7.32.0))(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(eslint-plugin-jsx-a11y@6.10.2(eslint@7.32.0))(eslint-plugin-react-hooks@4.6.2(eslint@7.32.0))(eslint-plugin-react@7.37.5(eslint@7.32.0))(eslint@7.32.0)(typescript@5.7.3)
+      eslint-config-react-app: 6.0.0(@typescript-eslint/eslint-plugin@5.62.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@5.7.3))(eslint@7.32.0)(typescript@5.7.3))(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@5.7.3))(babel-eslint@10.1.0(eslint@9.39.2))(eslint-plugin-flowtype@5.10.0(eslint@7.32.0))(eslint-plugin-import@2.32.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@5.7.3))(eslint-import-resolver-typescript@3.10.1)(eslint@7.32.0))(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(eslint-plugin-jsx-a11y@6.10.2(eslint@7.32.0))(eslint-plugin-react-hooks@4.6.2(eslint@7.32.0))(eslint-plugin-react@7.37.5(eslint@7.32.0))(eslint@7.32.0)(typescript@5.7.3)
       eslint-plugin-flowtype: 5.10.0(eslint@9.39.2)
       eslint-plugin-import: 2.32.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@5.7.3))(eslint-import-resolver-typescript@3.10.1)(eslint@9.39.2)
       eslint-plugin-jsx-a11y: 6.10.2(eslint@9.39.2)
@@ -15232,9 +15433,9 @@ snapshots:
       gatsby-link: 5.16.0(@gatsbyjs/reach-router@2.0.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       gatsby-page-utils: 3.16.0
       gatsby-parcel-config: 1.16.0(@parcel/core@2.8.3)
-      gatsby-plugin-page-creator: 5.16.0(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3))(graphql@16.12.0)
-      gatsby-plugin-typescript: 5.16.0(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3))
-      gatsby-plugin-utils: 4.16.0(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3))(graphql@16.12.0)
+      gatsby-plugin-page-creator: 5.16.0(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3))(graphql@16.12.0)
+      gatsby-plugin-typescript: 5.16.0(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3))
+      gatsby-plugin-utils: 4.16.0(gatsby@5.16.0(babel-eslint@10.1.0(eslint@9.39.2))(eslint-import-resolver-typescript@3.10.1)(eslint-plugin-jest@28.14.0(@typescript-eslint/eslint-plugin@8.54.0(@typescript-eslint/parser@8.54.0(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(typescript@5.7.3))(eslint@9.39.2)(jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0))(typescript@5.7.3))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(type-fest@4.41.0)(typescript@5.7.3))(graphql@16.12.0)
       gatsby-react-router-scroll: 6.16.0(@gatsbyjs/reach-router@2.0.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       gatsby-script: 2.16.0(@gatsbyjs/reach-router@2.0.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       gatsby-worker: 2.16.0
@@ -16043,6 +16244,26 @@ snapshots:
       - supports-color
       - ts-node
 
+  jest-cli@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0):
+    dependencies:
+      '@jest/core': 29.7.0(babel-plugin-macros@3.1.0)
+      '@jest/test-result': 29.7.0
+      '@jest/types': 29.6.3
+      chalk: 4.1.2
+      create-jest: 29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0)
+      exit: 0.1.2
+      import-local: 3.2.0
+      jest-config: 29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0)
+      jest-util: 29.7.0
+      jest-validate: 29.7.0
+      yargs: 17.7.2
+    transitivePeerDependencies:
+      - '@types/node'
+      - babel-plugin-macros
+      - supports-color
+      - ts-node
+    optional: true
+
   jest-config@29.7.0(@types/node@25.2.0)(babel-plugin-macros@3.1.0):
     dependencies:
       '@babel/core': 7.29.0
@@ -16072,6 +16293,37 @@ snapshots:
     transitivePeerDependencies:
       - babel-plugin-macros
       - supports-color
+
+  jest-config@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0):
+    dependencies:
+      '@babel/core': 7.29.0
+      '@jest/test-sequencer': 29.7.0
+      '@jest/types': 29.6.3
+      babel-jest: 29.7.0(@babel/core@7.29.0)
+      chalk: 4.1.2
+      ci-info: 3.9.0
+      deepmerge: 4.3.1
+      glob: 7.2.3
+      graceful-fs: 4.2.11
+      jest-circus: 29.7.0(babel-plugin-macros@3.1.0)
+      jest-environment-node: 29.7.0
+      jest-get-type: 29.6.3
+      jest-regex-util: 29.6.3
+      jest-resolve: 29.7.0
+      jest-runner: 29.7.0
+      jest-util: 29.7.0
+      jest-validate: 29.7.0
+      micromatch: 4.0.8
+      parse-json: 5.2.0
+      pretty-format: 29.7.0
+      slash: 3.0.0
+      strip-json-comments: 3.1.1
+    optionalDependencies:
+      '@types/node': 25.3.0
+    transitivePeerDependencies:
+      - babel-plugin-macros
+      - supports-color
+    optional: true
 
   jest-diff@27.5.1:
     dependencies:
@@ -16327,6 +16579,19 @@ snapshots:
       - babel-plugin-macros
       - supports-color
       - ts-node
+
+  jest@29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0):
+    dependencies:
+      '@jest/core': 29.7.0(babel-plugin-macros@3.1.0)
+      '@jest/types': 29.6.3
+      import-local: 3.2.0
+      jest-cli: 29.7.0(@types/node@25.3.0)(babel-plugin-macros@3.1.0)
+    transitivePeerDependencies:
+      - '@types/node'
+      - babel-plugin-macros
+      - supports-color
+      - ts-node
+    optional: true
 
   joi@17.13.3:
     dependencies:
@@ -17712,7 +17977,7 @@ snapshots:
 
   rlp@2.2.7:
     dependencies:
-      bn.js: 5.2.2
+      bn.js: 5.2.3
 
   router@2.2.0:
     dependencies:
@@ -17803,6 +18068,8 @@ snapshots:
   semver@6.3.1: {}
 
   semver@7.7.3: {}
+
+  semver@7.7.4: {}
 
   send@0.19.2:
     dependencies:
@@ -18659,6 +18926,8 @@ snapshots:
   undici-types@6.19.8: {}
 
   undici-types@7.16.0: {}
+
+  undici-types@7.18.2: {}
 
   unicode-canonical-property-names-ecmascript@2.0.1: {}
 
